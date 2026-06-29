@@ -1,2 +1,2 @@
 # Revolt-of-Robots-Brainrots-
-Is a tactical from XCOM Like
+It's a tactical from XCOM Like
